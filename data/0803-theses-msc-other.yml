@@ -3,7 +3,7 @@ items:
     entry: mastersthesis
     authors:
       - "H. Barreto"
-    title: "Diseño de un algorítmo heurístico para solucionar el problema de ruteo de vehículos con restricciones de ventanas de tiempo y flota heterogénea en la empresa Carnes Los Sauces S.A."
+    title: "Diseño de un algoritmo heurístico para solucionar el problema de ruteo de vehículos con restricciones de ventanas de tiempo y flota heterogénea en la empresa Carnes Los Sauces S.A."
     school: "Pontificia Universidad Javeriana Cali"
     degree: "Maestría en Ingeniería Industrial"
     address: "Colombia"
@@ -14,7 +14,7 @@ items:
       - "S. Fuentealba"
     title: "Propuesta y resolución de un modelo mip para la planificación táctica entre cosecha forestal y aserraderos, usando reglas de patrones dinámicos"
     school: "Universidad de Concepción"
-    degree: "Magister en Ingeniería Industrial"
+    degree: "Magíster en Ingeniería Industrial"
     address: "Chile"
     year: 2016
   - key: gomez2015heuristico
@@ -33,7 +33,7 @@ items:
     title: "A metaheuristic algorithm based on a granular tabu search for the distance constrained vehicle routing problem"
     school: "Universidad Nacional Autónoma de México"
     degree: "Maestría en Ingeniería"
-    address: "Mexico"
+    address: "México"
     year: 2013
   - key: lasso2013metaheuristica
     entry: mastersthesis

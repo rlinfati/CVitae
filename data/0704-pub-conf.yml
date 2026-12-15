@@ -10,8 +10,10 @@ items:
       - "J.R. Coronado-Hernández"
       - "G. Gatica"
     title: "GSPH-FC: A Geometric Space Partitioning Heuristic with Frontier Connectivity for the Euclidean TSP"
-    booktitle: "Applied Computer Sciences in Engineering"
+    booktitle: "Applied Computer Sciences in Engineering (WEA 2026)"
     year: 2027
+    publisher: "Springer"
+    series: "Communications in Computer and Information Science"
     volume: 3182
     number: ""
     pages: "459-469"
@@ -23,6 +25,15 @@ items:
     id-scopus: "2-s2.0-105054877279"
     id-google-scholar: "hMsQuOkrut0C"
     id-orcid: "232546006"
+  - key: ortiz2025sochedi
+    entry: inproceedings
+    authors:
+      - "V. Ortiz-Araya"
+      - "R. Linfati"
+    title: "Metodología de desarrollo temprana a través de semillero de investigación: una experiencia desde el grupo en vías de consolidación GeOSDSc-UBB"
+    booktitle: "XXXVII Congreso Chileno de Educación en Ingeniería (SOCHEDI 2025)"
+    year: 2025
+    id-google-scholar: "L7CI7m0gUJcC"
   - key: mena2025artiis
     entry: inproceedings
     authors:
@@ -31,8 +42,10 @@ items:
       - "M. Díaz-Palma"
       - "R. Linfati"
     title: "Optimization of Bucking Rules in the Forestry Industry Considering Taper Functions"
-    booktitle: "Advanced Research in Technologies, Information, Innovation and Sustainability"
+    booktitle: "Advanced Research in Technologies, Information, Innovation and Sustainability (ARTIIS 2024)"
     year: 2025
+    publisher: "Springer"
+    series: "Communications in Computer and Information Science"
     volume: 2345
     number: ""
     pages: "58-73"
@@ -46,15 +59,6 @@ items:
     id-google-scholar: "vDijr-p_gm4C"
     id-ubb-vrip: "7471"
     id-orcid: "232545986"
-  - key: ortiz2025sochedi
-    entry: inproceedings
-    authors:
-      - "V. Ortiz-Araya"
-      - "R. Linfati"
-    title: "Metodología de desarrollo temprana a través de semillero de investigación: una experiencia desde el grupo en vías de consolidación GeOSDSc-UBB"
-    booktitle: "SOCHEDI 2025"
-    year: 2025
-    id-google-scholar: "L7CI7m0gUJcC"
   - key: linfati2024ieom
     entry: inproceedings
     authors:
@@ -63,8 +67,10 @@ items:
       - "G. Latorre-Núñez"
       - "K. García-Vásquez"
     title: "A Metaheuristic for the Traveling Salesman Problem Considering Fuel Consumption"
-    booktitle: "Asia Pacific Conference on Industrial Engineering and Operations Management"
+    booktitle: "Proceedings of the 5th Asia Pacific Conference on Industrial Engineering and Operations Management"
     year: 2024
+    publisher: "IEOM Society"
+    pages: "1-2"
     issn-series: "2169-8767"
     isbn: "979-8-3507-1729-7"
     doi: "10.46254/AP05.20240025"
@@ -80,10 +86,8 @@ items:
     title: "Gestión sustentable del proceso productivo para una cadena de suministro agrícola"
     booktitle: "Anais do International Conference on Production Research Americas"
     year: 2023
-    volume: ""
-    number: ""
+    publisher: "Even3"
     pages: "1-8"
-    isbn-print: "x"
     isbn-online: "978-85-5722-913-6"
     doi: "10.29327/foreigners_subscription_icpr_americas22.664689"
     id-ubb-vrip: "7250"
@@ -99,8 +103,10 @@ items:
       - "D. Morillo-Torres"
       - "G. Gatica"
     title: "Design of a Wearable Assistive System for Visually Impaired People"
-    booktitle: "Computer Information Systems and Industrial Management 2022 - Lecture Notes in Computer Science"
+    booktitle: "Computer Information Systems and Industrial Management (CISIM 2022)"
     year: 2022
+    publisher: "Springer"
+    series: "Lecture Notes in Computer Science"
     volume: 13293
     number: ""
     pages: "123-135"
@@ -125,8 +131,10 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "Low-Cost Voice Assistant Design and Testing for Older Adults"
-    booktitle: "Computer Information Systems and Industrial Management 2022 - Lecture Notes in Computer Science"
+    booktitle: "Computer Information Systems and Industrial Management (CISIM 2022)"
     year: 2022
+    publisher: "Springer"
+    series: "Lecture Notes in Computer Science"
     volume: 13293
     number: ""
     pages: "107-122"
@@ -149,8 +157,10 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "The Periodic Location-Routing with Selective Recycling Problem: Two Solution Approaches"
-    booktitle: "IFAC-PapersOnLine - 17th IFAC Symposium - INCOM 2021"
+    booktitle: "17th IFAC Symposium on Information Control Problems in Manufacturing (INCOM 2021)"
     year: 2021
+    publisher: "Elsevier"
+    series: "IFAC-PapersOnLine"
     volume: 54
     number: 1
     pages: "787-792"
@@ -171,9 +181,12 @@ items:
       - "J.R. Coronado-Hernández"
       - "G. Gatica"
     title: "Design of an Information System for optimizing the Programming of nursing work shifts"
-    booktitle: "IOP Conference Series: Materials Science and Engineering - 844 - 012044"
+    booktitle: "Expotecnología 2019: Research, Innovation and Development in Engineering"
     year: 2020
-    pages: "1-9"
+    publisher: "IOP Publishing"
+    series: "IOP Conference Series: Materials Science and Engineering"
+    volume: 844
+    article-number: "012044"
     issn-print: "1757-8981"
     issn-online: "1757-899X"
     doi: "10.1088/1757-899x/844/1/012044"
@@ -190,8 +203,11 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "A New Mathematical Model for the Vehicle Routing Problem with Backhauls and Time Windows"
-    booktitle: "Information Technology and Systems: Proceedings of ICITS 2020 - AISC 1137"
+    booktitle: "Information Technology and Systems (ICITS 2020)"
     year: 2020
+    publisher: "Springer"
+    series: "Advances in Intelligent Systems and Computing"
+    volume: 1137
     pages: "46-53"
     issn-series-print: "2194-5357"
     issn-series-online: "2194-5365"
@@ -213,12 +229,13 @@ items:
       - "L.M. Escobar-Falcon"
       - "R. Linfati"
     title: "Models and metaheuristics for the Pollution Traveling Salesman Problem"
-    booktitle: "International Conference on Industrial Engineering and Operations Management"
+    booktitle: "Proceedings of the 9th International Conference on Industrial Engineering and Operations Management"
     year: 2019
+    publisher: "IEOM Society"
     pages: "3327-3328"
     issn-series: "2169-8767"
     isbn: "978-1-5323-5948-4"
-    doi: "10.46254/AN09.20190760"
+    doi: "10.46254/AN09.20190068"
     id-scopus: "2-s2.0-85067239849"
     id-ubb-vrip: "5691"
     id-orcid: "232545967"
@@ -232,8 +249,11 @@ items:
       - "R. Linfati"
       - "P. Toth"
     title: "An Iterated Local Search Algorithm for the Pollution Traveling Salesman Problem"
-    booktitle: "New Trends in Emerging Complex Real Life Problems"
+    booktitle: "New Trends in Emerging Complex Real Life Problems (ODS 2018)"
     year: 2018
+    publisher: "Springer"
+    series: "AIRO Springer Series"
+    volume: 1
     pages: "83-91"
     issn-series-print: "2523-7047"
     issn-series-online: "2523-7055"
@@ -244,6 +264,22 @@ items:
     id-google-scholar: "HE397vMXCloC"
     id-ubb-vrip: "4281"
     id-orcid: "232545974"
+  - key: bernal2018ieom
+    entry: inproceedings
+    authors:
+      - "J. Bernal-Moyano"
+      - "J.W. Escobar"
+      - "R. Linfati"
+    title: "A granular tabu search algorithm for a real case study of a vehicle routing problem with a heterogeneous fleet and time windows"
+    booktitle: "Proceedings of the 2nd European International Conference on Industrial Engineering and Operations Management"
+    year: 2018
+    publisher: "IEOM Society"
+    pages: "277-278"
+    issn-series: "2169-8767"
+    isbn: "978-1-5323-5945-3"
+    id-scopus: "2-s2.0-85066921920"
+    id-ubb-vrip: "5692"
+    id-orcid: "232545969"
   - key: diaz2018jiisic
     entry: inproceedings
     authors:
@@ -253,30 +289,15 @@ items:
       - "S. Gutiérrez"
       - "G. Gatica"
     title: "Web information system for the consignment and routing of vehicles"
-    booktitle: "JIISIC 2018 - Jornadas Iberoamericanas de Ingenieria de Software e Ingenieria del Conocimiento"
+    booktitle: "XIII Jornadas Iberoamericanas de Ingeniería de Software e Ingeniería del Conocimiento (JIISIC 2018)"
     year: 2018
+    publisher: "Curran Associates"
     pages: "109-124"
     isbn: "978-1-5108-6325-5"
-    doi: ""
     id-scopus: "2-s2.0-85050110380"
     id-google-scholar: "tkaPQYYpVKoC"
     id-ubb-vrip: "6426"
     id-orcid: "232545968"
-  - key: bernal2018ieom
-    entry: inproceedings
-    authors:
-      - "J. Bernal-Moyano"
-      - "J.W. Escobar"
-      - "R. Linfati"
-    title: "A granular tabu search algorithm for a real case study of a vehicle routing problem with a heterogeneous fleet and time windows"
-    booktitle: "European International Conference on Industrial Engineering and Operations Management"
-    year: 2018
-    pages: "277-278"
-    issn-series: "2169-8767"
-    isbn: "978-1-5323-5945-3"
-    id-scopus: "2-s2.0-85066921920"
-    id-ubb-vrip: "5692"
-    id-orcid: "232545969"
   - key: pradenas2015ewgord
     entry: inproceedings
     authors:
@@ -287,8 +308,9 @@ items:
       - "C. Artigues"
       - "P. López"
     title: "A mathematical model and solution for remanufacturing in a sawmill"
-    booktitle: "Workshop on OR for Development (EWG-ORD)"
+    booktitle: "EWG ORD-IFORS Workshop on OR for Development"
     year: 2015
+    pages: "1-10"
     id-google-scholar: "g3aElNc5_aQC"
   - key: escobar2015iesm
     entry: inproceedings
@@ -299,8 +321,9 @@ items:
       - "R. Linfati"
       - "M. Granada"
     title: "A hybrid metaheuristic approach for the capacitated vehicle routing problem with container loading constraints"
-    booktitle: "2015 International Conference on Industrial Engineering and Systems Management, IEEE IESM 2015"
+    booktitle: "2015 International Conference on Industrial Engineering and Systems Management (IESM)"
     year: 2015
+    publisher: "IEEE"
     pages: "1374-1382"
     isbn-electronic: "978-2-9600-5326-5"
     isbn-usb: "978-2-9600-5325-8"

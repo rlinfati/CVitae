@@ -28,7 +28,7 @@ items:
     authors:
       - "L. Espinoza"
       - "C. Villarreal"
-    title: "Estudio de Localizacion de las Principales Fuentes de Residuos Organicos en Cadenas de Suministro Cortas en la Region de Nuble"
+    title: "Estudio de Localización de las Principales Fuentes de Residuos Orgánicos en Cadenas de Suministro Cortas en la Región de Ñuble"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Comercial"
     year: "2025-2"
@@ -112,7 +112,7 @@ items:
     entry: mastersthesis
     authors:
       - "J. Torres"
-    title: "Modelo de Optimizacion de Rutas Vehiculares Multimodal con Dependencia del Tiempo para la Distribucion De Insumos Medicos"
+    title: "Modelo de Optimización de Rutas Vehiculares Multimodal con Dependencia del Tiempo para la Distribución De Insumos Médicos"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2024-2"
@@ -133,7 +133,7 @@ items:
     entry: mastersthesis
     authors:
       - "J. Sanhueza"
-    title: "Propuesta de Implementacion del Ciclo PDCA en Area Maquina para disminuir los tiempos perdidos en lineas de embalaje"
+    title: "Propuesta de Implementación del Ciclo PDCA en Área Máquina para disminuir los tiempos perdidos en líneas de embalaje"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2024-2"
@@ -142,7 +142,7 @@ items:
     entry: mastersthesis
     authors:
       - "J. Morales"
-    title: "Evaluacion de Viabilidad y Rentabilidad de un Proyecto de Outsourcing de Servicios Empresariales en Concepcion Region del Bio-Bio"
+    title: "Evaluación de Viabilidad y Rentabilidad de un Proyecto de Outsourcing de Servicios Empresariales en Concepción Región del Bío-Bío"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2024-2"
@@ -413,14 +413,14 @@ items:
     entry: mastersthesis
     authors:
       - "M. Hoffmann"
-    title: "Propuesta de un modelo matemático que integre la planificacíon táctica entre cosecha y aserraderos usando generación de columna"
+    title: "Propuesta de un modelo matemático que integre la planificación táctica entre cosecha y aserraderos usando generación de columna"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2021-1"
     ubb-WERKEN-id: "66367"
     ubb-WERKEN-call: "M(E) 621.7 H675 2021"
     ubb-WERKEN-author: "Hoffmann Iturra, Maverich Harrison"
-    ubb-WERKEN-title: "Propuesta de un modelo matemático que integre la planificacíon táctica entre cosecha y aserraderos usando generación de columna = Proposal of a mathematical model that integrates tactical planning between foresty harvesting and sawmills using column gener"
+    ubb-WERKEN-title: "Propuesta de un modelo matemático que integre la planificación táctica entre cosecha y aserraderos usando generación de columna = Proposal of a mathematical model that integrates tactical planning between foresty harvesting and sawmills using column gener"
   - key: neira2020almacenes
     entry: mastersthesis
     authors:
@@ -470,7 +470,7 @@ items:
     entry: mastersthesis
     authors:
       - "N. Sanhueza"
-    title: "Estudio de factibilidad para la implementacion de un cesfam"
+    title: "Estudio de factibilidad para la implementación de un cesfam"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2020-1"
@@ -550,7 +550,7 @@ items:
     entry: mastersthesis
     authors:
       - "J. Jara"
-    title: "Diseño de una propuesta de planificacion estratégica"
+    title: "Diseño de una propuesta de planificación estratégica"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2019-2"
@@ -566,7 +566,7 @@ items:
     entry: mastersthesis
     authors:
       - "A. Cichella"
-    title: "Propuesta de mejora del proceso de seguimiento de clientes con financiamiento aplicando metodologia lean seis sigma"
+    title: "Propuesta de mejora del proceso de seguimiento de clientes con financiamiento aplicando metodología lean seis sigma"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2019-2"
@@ -597,14 +597,14 @@ items:
   - key: yanez2019regresion
     entry: mastersthesis
     authors:
-      - "C. Yañez"
+      - "C. Yáñez"
     title: "Aplicación del modelo de regresión múltiple y series de tiempo para la ocurrencia de licencias médicas en Jardines Junji VTF en la comuna de Penco"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2019-1"
     ubb-WERKEN-id: "65841"
     ubb-WERKEN-call: "M(DC) 621.7 Y18 2019"
-    ubb-WERKEN-author: "Yañez Medina, Carmen Gloria"
+    ubb-WERKEN-author: "Yáñez Medina, Carmen Gloria"
     ubb-WERKEN-title: "Aplicación del modelo de regresión múltiple y series de tiempo para la ocurrencia de licencias médicas en Jardines Junji VTF en la comuna de Penco"
   - key: merino2019produccion
     entry: mastersthesis
@@ -778,7 +778,7 @@ items:
     entry: mastersthesis
     authors:
       - "P. López"
-    title: "Plan de negocios para la creacion de una empresa de aseo industrial"
+    title: "Plan de negocios para la creación de una empresa de aseo industrial"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2017-1"
@@ -878,7 +878,7 @@ items:
     entry: mastersthesis
     authors:
       - "C. Zambrano"
-    title: "Elaboración de un modelo matemático integrado para el fixture y la asignación de arbitros del campeonato nacional de fútbol y otros deportes"
+    title: "Elaboración de un modelo matemático integrado para el fixture y la asignación de árbitros del campeonato nacional de fútbol y otros deportes"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2015-1"
@@ -886,7 +886,7 @@ items:
     entry: mastersthesis
     authors:
       - "C. Mandiola"
-    title: "Una heuristica para el problema de ruteo de vehiculos con capacidad y autonomia limitada de baterias"
+    title: "Una heurística para el problema de ruteo de vehículos con capacidad y autonomía limitada de baterías"
     school: "Universidad del Bío-Bío"
     degree: "Ingeniería Civil Industrial"
     year: "2015-1"

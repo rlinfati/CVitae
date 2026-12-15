@@ -1,12 +1,107 @@
 items:
+  - key: poblete2026claio
+    entry: inproceedings
+    authors:
+      - "*V. Poblete"
+      - "*M. Vidal"
+      - "G. Gatica"
+      - "R. Linfati"
+      - "J. Coronado"
+    title: "AA and Mathematical Modeling of Three-Dimensional Packaging with Weight Constraints: A Hybrid Approach for Real-World Logistics Environments"
+    booktitle: "XXIII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Bogotá, Colombia"
+    year: 2026
+    month: "November"
+    url: "https://asociocolombia.org/site/claio-2026-home/"
+  - key: maureira2026claio
+    entry: inproceedings
+    authors:
+      - "*J. Maureira-Constenla"
+      - "V. Ortiz-Araya"
+      - "F. Troncoso-Espinosa"
+      - "R. Linfati"
+    title: "Situación actual en la adopción de la industria 4.0 en cadenas de suministro de productos perecibles"
+    booktitle: "XXIII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Bogotá, Colombia"
+    year: 2026
+    month: "November"
+    url: "https://asociocolombia.org/site/claio-2026-home/"
+  - key: soto2026claio
+    entry: inproceedings
+    authors:
+      - "R. Soto-Concha"
+      - "D. Morillo-Torres"
+      - "J.W. Escobar"
+      - "*R. Linfati"
+    title: "The Vehicle Routing Problem with Release Times and Reloading at Mobile Satellites: A Variable Neighborhood Search Approach"
+    booktitle: "XXIII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Bogotá, Colombia"
+    year: 2026
+    month: "November"
+    url: "https://asociocolombia.org/site/claio-2026-home/"
+  - key: valenzuela2026claio
+    entry: inproceedings
+    authors:
+      - "*C. Valenzuela"
+      - "D. Morillo-Torres"
+      - "F. Troncoso-Espinosa"
+      - "R. Linfati"
+    title: "Modeling Oncology Patient Flow Optimization as a Resource-Constrained Project Scheduling Problem with Maximum Care-Time Constraints"
+    booktitle: "XXIII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Bogotá, Colombia"
+    year: 2026
+    month: "November"
+    url: "https://asociocolombia.org/site/claio-2026-home/"
+  - key: araya2026claio
+    entry: inproceedings
+    authors:
+      - "*N. Araya-Valenzuela"
+      - "V. Ortiz-Araya"
+      - "R. Linfati"
+      - "A. Pagès-Bernaus"
+    title: "Modelo de transporte en cadenas de suministro de fruta orgánica fresca para optimizar centros de acopio integrando GIS"
+    booktitle: "XXIII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Bogotá, Colombia"
+    year: 2026
+    month: "November"
+    url: "https://asociocolombia.org/site/claio-2026-home/"
+  - key: alvarado2026claio
+    entry: inproceedings
+    authors:
+      - "*F. Alvarado-Cortés"
+      - "V. Ortiz-Araya"
+      - "A. Pagès-Bernaus"
+      - "R. Linfati"
+    title: "Optimización del proceso productivo para flores de corte en una cadena de suministro agrícola"
+    booktitle: "XXIII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Bogotá, Colombia"
+    year: 2026
+    month: "November"
+    url: "https://asociocolombia.org/site/claio-2026-home/"
+  - key: gomez2026wea
+    entry: inproceedings
+    authors:
+      - "*M. Gómez-Navarro"
+      - "R. Linfati"
+      - "J.C. Figueroa-García"
+      - "C.A. Franco"
+      - "D. Morillo-Torres"
+      - "J.R. Coronado-Hernández"
+      - "G. Gatica"
+    title: "GSPH-FC: A Geometric Space Partitioning Heuristic with Frontier Connectivity for the Euclidean TSP"
+    booktitle: "13th Workshop on Engineering Applications"
+    address: "Bogotá, Colombia"
+    year: 2026
+    month: "October"
+    url: "https://link.springer.com/book/10.1007/978-3-032-41324-6"
   - key: valenzuela2025optima
     entry: inproceedings
     authors:
       - "*C. Valenzuela"
       - "F. Troncoso-Espinosa"
       - "R. Linfati"
-    title: "Comparacion de modelos predictivos para anticipar la ocupacion de camas por enfermedades respiratorias en un hospital publico chileno"
-    booktitle: "Optima 2025"
+    title: "Comparación de modelos predictivos para anticipar la ocupación de camas por enfermedades respiratorias en un hospital público chileno"
+    booktitle: "XV Congreso Chileno de Investigación Operativa"
     address: "Coquimbo, Chile"
     year: 2025
     month: "December"
@@ -19,8 +114,8 @@ items:
       - "D. Morillo-Torres"
       - "R. Linfati"
       - "G. Gatica"
-    title: "Analisis de Rutas para Drones de Vigilancia Usando Maximum Scatter Colored TSP y Tecnicas de Clustering"
-    booktitle: "Optima 2025"
+    title: "Análisis de Rutas para Drones de Vigilancia Usando Maximum Scatter Colored TSP y Técnicas de Clustering"
+    booktitle: "XV Congreso Chileno de Investigación Operativa"
     address: "Coquimbo, Chile"
     year: 2025
     month: "December"
@@ -33,8 +128,8 @@ items:
       - "R. Linfati"
       - "D. Morillo-Torres"
       - "G. Gatica"
-    title: "Repositorio de Estrategias Exactas y Heuristicas para el TSP"
-    booktitle: "Optima 2025"
+    title: "Repositorio de Estrategias Exactas y Heurísticas para el TSP"
+    booktitle: "XV Congreso Chileno de Investigación Operativa"
     address: "Coquimbo, Chile"
     year: 2025
     month: "December"
@@ -48,8 +143,8 @@ items:
       - "V. Ortiz-Araya"
       - "J.W. Escobar"
       - "*R. Linfati"
-    title: "Modelo Matematico para la toma de decisiones sostenibles en una cadena de suministro de madera solida chilena bajo conflicto territorial"
-    booktitle: "Optima 2025"
+    title: "Modelo Matemático para la toma de decisiones sostenibles en una cadena de suministro de madera sólida chilena bajo conflicto territorial"
+    booktitle: "XV Congreso Chileno de Investigación Operativa"
     address: "Coquimbo, Chile"
     year: 2025
     month: "December"
@@ -61,8 +156,8 @@ items:
       - "G. Latorre-Núñez"
       - "D. Morillo-Torres"
       - "R. Linfati"
-    title: "Propuesta de modelo matematico para una nueva variante del VRP con tiempos de liberacion y uso de sitios satelites"
-    booktitle: "Optima 2025"
+    title: "Propuesta de modelo matemático para una nueva variante del VRP con tiempos de liberación y uso de sitios satélites"
+    booktitle: "XV Congreso Chileno de Investigación Operativa"
     address: "Coquimbo, Chile"
     year: 2025
     month: "December"
@@ -72,9 +167,9 @@ items:
     authors:
       - "*V. Ortiz-Araya"
       - "*R. Linfati"
-    title: "Metodologia de Desarrollo Temprana a Traves de Semillero de Investigacion"
-    booktitle: "SOCHEDI 2025"
-    address: "Concepcion, Chile"
+    title: "Metodología de Desarrollo Temprana a Través de Semillero de Investigación"
+    booktitle: "XXXVII Congreso Chileno de Educación en Ingeniería"
+    address: "Concepción, Chile"
     year: 2025
     month: "October"
     url: "https://sochedi2025.ubiobio.cl/"
@@ -83,8 +178,8 @@ items:
     authors:
       - "*R. Linfati"
     title: "Scalable Metaheuristic Strategies for TSP and VRP"
-    booktitle: "22nd EU/ME meeting x Quantum School"
-    address: "Kaiserslautern, Germany"
+    booktitle: "22nd EU/ME Meeting x Quantum School on Emerging Optimization Methods"
+    address: "Kaiserslautern, Deutschland"
     year: 2025
     month: "September"
     url: "https://perso.isima.fr/~lacomme/EUME_JE2/EUME_Joint_Event.php"
@@ -96,8 +191,8 @@ items:
       - "C. Rozas"
       - "K. García-Vásquez"
     title: "Una matheurística para el problema del vendedor viajero considerando el consumo de combustible"
-    booktitle: "CLAIO 2024"
-    address: "Guadalajara, Mexico"
+    booktitle: "XXII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Guadalajara, México"
     year: 2024
     month: "October"
     url: "http://www.smio.org/home-claio-2024.html"
@@ -107,9 +202,9 @@ items:
       - "*F. Vergara"
       - "J.F. Mena-Reyes"
       - "R. Linfati"
-    title: "Revision Sistematica de Tecnicas Cuantitativas para la Toma de Decisiones Sustentables en la Cadena de Suministros desde el Bosque a la Madera"
-    booktitle: "CLAIO 2024"
-    address: "Guadalajara, Mexico"
+    title: "Revisión Sistemática de Técnicas Cuantitativas para la Toma de Decisiones Sustentables en la Cadena de Suministros desde el Bosque a la Madera"
+    booktitle: "XXII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Guadalajara, México"
     year: 2024
     month: "October"
     url: "http://www.smio.org/home-claio-2024.html"
@@ -120,9 +215,9 @@ items:
       - "A. Pagès-Bernaus"
       - "R. Linfati"
       - "C. Rozas"
-    title: "Gestion de planificacion agrícola para la cadena de suministro de pequeños productores considerando huella de carbono"
-    booktitle: "CLAIO 2024"
-    address: "Guadalajara, Mexico"
+    title: "Gestión de planificación agrícola para la cadena de suministro de pequeños productores considerando huella de carbono"
+    booktitle: "XXII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Guadalajara, México"
     year: 2024
     month: "October"
     url: "http://www.smio.org/home-claio-2024.html"
@@ -134,7 +229,7 @@ items:
       - "M. Díaz-Palma"
       - "*R. Linfati"
     title: "Optimization of Bucking Rules in the Forestry Industry Considering Taper Functions"
-    booktitle: "ARTIIS 2024"
+    booktitle: "4th International Conference on Advanced Research in Technologies, Information, Innovation and Sustainability"
     address: "Santiago, Chile"
     year: 2024
     month: "October"
@@ -147,7 +242,7 @@ items:
       - "G. Latorre-Núñez"
       - "K. García-Vásquez"
     title: "A Metaheuristic for the Traveling Salesman Problem Considering Fuel Consumption"
-    booktitle: "IEOM 2024"
+    booktitle: "5th Asia Pacific Conference on Industrial Engineering and Operations Management"
     address: "Tokyo, Japan"
     year: 2024
     month: "September"
@@ -157,8 +252,8 @@ items:
     authors:
       - "*J.F. Mena-Reyes"
       - "*R. Linfati"
-    title: "Optimizacion Sustentable de la Cadena de Suministro de Madera Solida en la Macrozona Sur de Chile"
-    booktitle: "CIIL 2024"
+    title: "Optimización Sustentable de la Cadena de Suministro de Madera Sólida en la Macrozona Sur de Chile"
+    booktitle: "I Congreso Internacional de Industria y Logística"
     address: "Santa Marta, Colombia"
     year: 2024
     month: "September"
@@ -171,8 +266,8 @@ items:
       - "E. Santana"
       - "J.W. Escobar"
     title: "Metaheuristic Algorithm Based on Tabu Search for Consistent Vehicle Routing Problem"
-    booktitle: "DIS 2023"
-    address: "Prague, Czech Republic"
+    booktitle: "6th International Conference on the Dynamics of Information Systems"
+    address: "Praha, Česko"
     year: 2023
     month: "September"
     url: "https://dis2023.ujep.cz/"
@@ -184,11 +279,11 @@ items:
       - "E. Santana"
       - "J.W. Escobar"
     title: "Metaheuristic Algorithm Based on Tabu Search for Consistent Vehicle Routing Problem"
-    booktitle: "IFORS 2023"
+    booktitle: "23rd Conference of the International Federation of Operational Research Societies"
     address: "Santiago, Chile"
     year: 2023
     month: "July"
-    url: "https://ifors2023.com/"
+    url: "https://doi.org/10.1287/ifors.2023"
   - key: gatica2023ifors
     entry: inproceedings
     authors:
@@ -198,11 +293,11 @@ items:
       - "R. Linfati"
       - "J.R. Coronado-Hernández"
     title: "Vehicle routing problem with backhauls, time windows and stochastic demand"
-    booktitle: "IFORS 2023"
+    booktitle: "23rd Conference of the International Federation of Operational Research Societies"
     address: "Santiago, Chile"
     year: 2023
     month: "July"
-    url: "https://ifors2023.com/"
+    url: "https://doi.org/10.1287/ifors.2023"
   - key: corral2022claio
     entry: inproceedings
     authors:
@@ -210,7 +305,7 @@ items:
       - "E. Forcael"
       - "*R. Linfati"
     title: "Evaluación de la programación laboral y eficiencia de proyectos de construcción a través de un modelo de optimización multiobjetivo en el contexto de la pandemia Covid-19"
-    booktitle: "CLAIO 2022"
+    booktitle: "XXI Congreso Latino-Iberoamericano de Investigación Operativa"
     address: "Buenos Aires, Argentina"
     year: 2022
     month: "December"
@@ -222,7 +317,7 @@ items:
       - "C. Contreras-Bolton"
       - "R. Linfati"
     title: "Un Modelo matemático y una mateheurística para una nueva variante del Pollution Traveling Salesman Problem"
-    booktitle: "CLAIO 2022"
+    booktitle: "XXI Congreso Latino-Iberoamericano de Investigación Operativa"
     address: "Buenos Aires, Argentina"
     year: 2022
     month: "December"
@@ -235,8 +330,8 @@ items:
       - "R. Linfati"
       - "C. Rozas"
     title: "Gestión sustentable del proceso productivo para una cadena de suministro agrícola"
-    booktitle: "ICPR 2022"
-    address: "Curitiba, Brazil"
+    booktitle: "11th International Conference on Production Research - Americas"
+    address: "Curitiba, Brasil"
     year: 2022
     month: "November"
     url: "https://www.pb.utfpr.edu.br/icpr2022/"
@@ -251,7 +346,7 @@ items:
       - "D. Morillo-Torres"
       - "G. Gatica"
     title: "Design of a Wearable Assistive System for Visually Impaired People"
-    booktitle: "CISIM 2022"
+    booktitle: "21st International Conference on Computer Information Systems and Industrial Management"
     address: "Barranquilla, Colombia"
     year: 2022
     month: "July"
@@ -267,7 +362,7 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "Low-Cost Voice Assistant Design and Testing for Older Adults"
-    booktitle: "CISIM 2022"
+    booktitle: "21st International Conference on Computer Information Systems and Industrial Management"
     address: "Barranquilla, Colombia"
     year: 2022
     month: "July"
@@ -278,8 +373,8 @@ items:
       - "*R. Linfati"
       - "C. Rozas"
       - "C. Picarte"
-    title: "Optimizacion de Esquemas de Corte Dinamicos para PYMES Madereras Mediante una Herramienta de Gestion"
-    booktitle: "Optima 2021"
+    title: "Optimización de Esquemas de Corte Dinámicos para PYMES Madereras Mediante una Herramienta de Gestión"
+    booktitle: "XIV Congreso Chileno de Investigación Operativa"
     address: "Talca, Chile"
     year: 2022
     month: "March"
@@ -289,8 +384,8 @@ items:
     authors:
       - "*C. Cataldo-Díaz"
       - "R. Linfati"
-    title: "Modelos de programacion lineal entera mixta para resolver el problema de ruteo de vehiculos considerando los estados de carga de las baterias"
-    booktitle: "Optima 2021"
+    title: "Modelos de programación lineal entera mixta para resolver el problema de ruteo de vehículos considerando los estados de carga de las baterías"
+    booktitle: "XIV Congreso Chileno de Investigación Operativa"
     address: "Talca, Chile"
     year: 2022
     month: "March"
@@ -304,11 +399,11 @@ items:
       - "D. Rodríguez"
       - "*D. Álvarez"
     title: "Location of logistic platforms and routing of pineapple collection"
-    booktitle: "EURO 2021"
+    booktitle: "31st European Conference on Operational Research"
     address: "Athens, Greece"
     year: 2021
     month: "July"
-    url: "https://euro2021athens.com/"
+    url: "https://euro2021.euro-online.org/"
   - key: flores2021incomtalk
     entry: inproceedings
     authors:
@@ -318,8 +413,8 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "The Periodic Location-Routing with Selective Recycling Problem: Two Solution Approaches"
-    booktitle: "17th IFAC Symposium - INCOM 2021"
-    address: "Budapest, Hungary"
+    booktitle: "17th IFAC Symposium on Information Control Problems in Manufacturing"
+    address: "Budapest, Magyarország"
     year: 2021
     month: "June"
     url: "https://incom2021.org/"
@@ -332,8 +427,8 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "A new mathematical model for the vehicle routing problem with backhauls and time windows"
-    booktitle: "ICITS 2020"
-    address: "Bogota, Colombia"
+    booktitle: "International Conference on Information Technology & Systems"
+    address: "Bogotá, Colombia"
     year: 2020
     month: "February"
     url: "http://www.icits.me/index.php?lang=en"
@@ -345,11 +440,11 @@ items:
       - "P. Palominos"
       - "*R. Linfati"
     title: "El Problema de Ruteo de Vehiiculos con tiempos de llegada obligatorios y latencia aplazada"
-    booktitle: "Optima 2019"
+    booktitle: "XIII Congreso Chileno de Investigación Operativa"
     address: "Santa Cruz, Chile"
     year: 2019
     month: "November"
-    url: "http://www.optima2019.cl/"
+    url: "https://www.ichio.cl/"
   - key: osorio2019optima
     entry: inproceedings
     authors:
@@ -358,11 +453,11 @@ items:
       - "C. Contreras-Bolton"
       - "R. Linfati"
     title: "Enfoques bi-objetivo del Hub Location Problem, Modelos aplicados al transporte de carga de exportacioon"
-    booktitle: "Optima 2019"
+    booktitle: "XIII Congreso Chileno de Investigación Operativa"
     address: "Santa Cruz, Chile"
     year: 2019
     month: "November"
-    url: "http://www.optima2019.cl/"
+    url: "https://www.ichio.cl/"
   - key: osores2019expotec
     entry: inproceedings
     authors:
@@ -373,8 +468,8 @@ items:
       - "*J.R. Coronado-Hernández"
       - "G. Gatica"
     title: "Design of an Information System for optimizing the Programming of Nursing Work Shifts"
-    booktitle: "Expotecnologia 2019"
-    address: "Cartagema de Indias, Colombia"
+    booktitle: "Expotecnología 2019"
+    address: "Cartagena de Indias, Colombia"
     year: 2019
     month: "October"
     url: "https://easychair.org/cfp/EXPOTECNOLOGIA_2019"
@@ -387,29 +482,29 @@ items:
       - "G. Cabrera"
       - "*D. Morillo-Torres"
       - "R. Linfati"
-    title: "Una red Neuroral Artificial para diagostico de Neumonia"
-    booktitle: "CIIO 2019"
-    address: "Cartagema de Indias, Colombia"
+    title: "Una red Neuronal Artificial para diagnóstico de Neumonía"
+    booktitle: "VI Congreso Internacional Industria y Organizaciones"
+    address: "Cartagena de Indias, Colombia"
     year: 2019
     month: "August"
-    url: "https://www.urosario.edu.co/VI-Congreso-Internacional-Industria-Organizacione/inicio/"
+    url: "https://seprologistica.unal.edu.co/CIIO"
   - key: linfati2019informs
     entry: inproceedings
     authors:
       - "*R. Linfati"
     title: "Comparison of Trajectory Based Metaheuristics for the Electric Vehicle Routing Problem"
-    booktitle: "INFORMS 2019 International"
-    address: "Cancun, Mexico"
+    booktitle: "INFORMS-ALIO International Meeting"
+    address: "Cancún, México"
     year: 2019
     month: "June"
-    url: "http://meetings2.informs.org/wordpress/2019international/"
+    url: "https://www.informs.org/"
   - key: osorio2019euro
     entry: inproceedings
     authors:
       - "*A. Osorio-Mora"
       - "R. Linfati"
     title: "Deterministic and robust models for a multimodal capacitated Hub Location Problem with multi-commodity: A case study in Chilean export process"
-    booktitle: "EURO 2019"
+    booktitle: "30th European Conference on Operational Research"
     address: "Dublin, Ireland"
     year: 2019
     month: "June"
@@ -424,7 +519,7 @@ items:
       - "L.M. Escobar-Falcon"
       - "R. Linfati"
     title: "Models and Metaheuristics for the Pollution Traveling Salesman Problem"
-    booktitle: "IEOM 2019"
+    booktitle: "9th International Conference on Industrial Engineering and Operations Management"
     address: "Bangkok, Thailand"
     year: 2019
     month: "March"
@@ -436,11 +531,11 @@ items:
       - "R. Linfati"
       - "J. Bernal-Moyano"
     title: "Metaheuristic algorithms for real cases of Vehicle Routing Problems with Heterogeneous Fleet and Time Windows"
-    booktitle: "XIX CLAIO"
-    address: "Lima, Peru"
+    booktitle: "XIX Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Lima, Perú"
     year: 2018
     month: "September"
-    url: "http://www.sopios.org.pe/claio2018/"
+    url: "https://easychair.org/smart-program/CLAIO2018/index.html"
   - key: osorio2018claio
     entry: inproceedings
     authors:
@@ -449,22 +544,22 @@ items:
       - "F. Núñez-Cerda"
       - "R. Linfati"
     title: "Una aplicación del Hub Location Problem capacitado en el transporte multimodal de carga en el sur de Chile"
-    booktitle: "XIX CLAIO"
-    address: "Lima, Peru"
+    booktitle: "XIX Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Lima, Perú"
     year: 2018
     month: "September"
-    url: "http://www.sopios.org.pe/claio2018/"
+    url: "https://easychair.org/smart-program/CLAIO2018/index.html"
   - key: linfati2018claio
     entry: inproceedings
     authors:
       - "*R. Linfati"
       - "J.W. Escobar"
     title: "Metaheuristics for the Electric Vehicle Routing Problem"
-    booktitle: "XIX CLAIO"
-    address: "Lima, Peru"
+    booktitle: "XIX Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Lima, Perú"
     year: 2018
     month: "September"
-    url: "http://www.sopios.org.pe/claio2018/"
+    url: "https://easychair.org/smart-program/CLAIO2018/index.html"
   - key: cacchiani2018airo
     entry: inproceedings
     authors:
@@ -475,8 +570,8 @@ items:
       - "R. Linfati"
       - "P. Toth"
     title: "An Iterated Local Search Algorithm for the Pollution Traveling Salesman Problem"
-    booktitle: "XLVIII AIRO Meeting"
-    address: "Taormina, Italy"
+    booktitle: "International Conference on Optimization and Decision Science"
+    address: "Taormina, Italia"
     year: 2018
     month: "September"
     url: "http://www.airoconference.it/ods2018/"
@@ -487,7 +582,7 @@ items:
       - "J.W. Escobar"
       - "R. Linfati"
     title: "A Granular Tabu Search Algorithm for a Real Case Study of a Vehicle Routing Problem with a Heterogeneous Fleet and Time Windows"
-    booktitle: "IEOM 2018"
+    booktitle: "2nd European International Conference on Industrial Engineering and Operations Management"
     address: "Paris, France"
     year: 2018
     month: "July"
@@ -498,7 +593,7 @@ items:
       - "*R. Linfati"
       - "J.W. Escobar"
     title: "Metaheuristics for the Electric Vehicle Routing Problem"
-    booktitle: "Alio Euro 2018"
+    booktitle: "Joint EURO/ALIO International Conference 2018 on Applied Combinatorial Optimization"
     address: "Bologna, Italia"
     year: 2018
     month: "June"
@@ -511,7 +606,7 @@ items:
       - "R. Linfati"
       - "J.W. Escobar"
     title: "A Mixed Integer Programming Model for location and routing of recyclables"
-    booktitle: "Alio Euro 2018"
+    booktitle: "Joint EURO/ALIO International Conference 2018 on Applied Combinatorial Optimization"
     address: "Bologna, Italia"
     year: 2018
     month: "June"
@@ -525,7 +620,7 @@ items:
       - "R. Linfati"
       - "J.W. Escobar"
     title: "A granular Tabu Search to Periodic Location Routing Problem"
-    booktitle: "Alio Euro 2018"
+    booktitle: "Joint EURO/ALIO International Conference 2018 on Applied Combinatorial Optimization"
     address: "Bologna, Italia"
     year: 2018
     month: "June"
@@ -540,10 +635,10 @@ items:
       - "*G. Gatica"
     title: "Web Information System for the Consignment and Routing of Vehicles"
     booktitle: "XIII Jornadas Iberoamericanas de Ingeniería de Software e Ingeniería del Conocimiento"
-    address: "Atacama, Chile"
+    address: "Copiapó, Chile"
     year: 2018
     month: "June"
-    url: "http://www.jiisic18.diicc.uda.cl/"
+    url: "https://www.proceedings.com/39556.html"
   - key: tapia2017optima
     entry: inproceedings
     authors:
@@ -553,11 +648,11 @@ items:
       - "M. Granada"
       - "R. Linfati"
     title: "Una solución MH basada en GRASP, para el problema de ruteo de vehículos con múltiples depósitos con flota heterogénea"
-    booktitle: "Optima 2017"
+    booktitle: "XII Congreso Chileno de Investigación Operativa"
     address: "Viña del Mar, Chile"
     year: 2017
     month: "November"
-    url: "http://www.optima2017.cl/"
+    url: "https://www.ichio.cl/"
   - key: flores2017optima
     entry: inproceedings
     authors:
@@ -566,32 +661,32 @@ items:
       - "J.W. Escobar"
       - "R. Linfati"
     title: "Un Algoritmo heurístico para localización y ruteo de reciclaje"
-    booktitle: "Optima 2017"
+    booktitle: "XII Congreso Chileno de Investigación Operativa"
     address: "Viña del Mar, Chile"
     year: 2017
     month: "November"
-    url: "http://www.optima2017.cl/"
+    url: "https://www.ichio.cl/"
   - key: contreras2017optima
     entry: inproceedings
     authors:
       - "*D. Contreras"
       - "R. Linfati"
     title: "El problema de múltiples viajeros con demanda compartida aplicado a cuadrillas de mantenimiento de áreas verdes"
-    booktitle: "Optima 2017"
+    booktitle: "XII Congreso Chileno de Investigación Operativa"
     address: "Viña del Mar, Chile"
     year: 2017
     month: "November"
-    url: "http://www.optima2017.cl/"
+    url: "https://www.ichio.cl/"
   - key: linfati2017optima
     entry: inproceedings
     authors:
       - "*R. Linfati"
     title: "A trajectory-based metaheuristic for the Electric Vehicle Routing Problem"
-    booktitle: "Optima 2017"
+    booktitle: "XII Congreso Chileno de Investigación Operativa"
     address: "Viña del Mar, Chile"
     year: 2017
     month: "November"
-    url: "http://www.optima2017.cl/"
+    url: "https://www.ichio.cl/"
   - key: ahumada2017vns
     entry: inproceedings
     authors:
@@ -601,11 +696,11 @@ items:
       - "J.W. Escobar"
       - "R. Linfati"
     title: "Heuristic algorithms for locating charging points and routing of electric vehicles"
-    booktitle: "VNS 2017"
-    address: "Ouro Preto, Brazil"
+    booktitle: "5th International Conference on Variable Neighborhood Search"
+    address: "Ouro Preto, Brasil"
     year: 2017
     month: "October"
-    url: "http://vnsconference.ufop.br/"
+    url: "https://doi.org/10.1016/j.endm.2018.03.001"
   - key: gatica2017ciio
     entry: inproceedings
     authors:
@@ -614,8 +709,8 @@ items:
       - "R. Linfati"
       - "J.W. Escobar"
     title: "Un modelo de programación entera mixta, para localización y ruteo de reciclaje selectivo"
-    booktitle: "CIIO 2017"
-    address: "Medellin, Colombia"
+    booktitle: "IV Congreso Internacional Industria y Organizaciones"
+    address: "Medellín, Colombia"
     year: 2017
     month: "July"
     url: "http://ingenieria.udea.edu.co/ciio2017/"
@@ -624,21 +719,21 @@ items:
     authors:
       - "*R. Linfati"
     title: "Comparison of trajectory based metaheuristics for the electric vehicle routing problem"
-    booktitle: "XXI IFORS"
-    address: "Quebec, Canada"
+    booktitle: "21st Conference of the International Federation of Operational Research Societies"
+    address: "Québec, Canada"
     year: 2017
     month: "July"
-    url: "http://ifors2017.ca/"
+    url: "https://www.ifors.org/ifors-2017/"
   - key: linfati2016smio
     entry: inproceedings
     authors:
       - "*R. Linfati"
     title: "El problema de ruteo de vehículos eléctricos multi deposito, comparación de metaheurísticas granulares de trayectoria"
-    booktitle: "V SMIO"
-    address: "Madero, Mexico"
+    booktitle: "V Congreso de la Sociedad Mexicana de Investigación de Operaciones"
+    address: "Ciudad Madero, México"
     year: 2016
     month: "October"
-    url: "http://www.itcm.edu.mx/smio2016/"
+    url: "https://www.smio.org/"
   - key: linfati2016meta
     entry: inproceedings
     authors:
@@ -646,7 +741,7 @@ items:
       - "J.W. Escobar"
       - "P. Toth"
     title: "A granular variable tabu neighborhood search for the capacitated location routing problem"
-    booktitle: "VI META"
+    booktitle: "6th International Conference on Metaheuristics and Nature Inspired Computing"
     address: "Marrakech, Morocco"
     year: 2016
     month: "October"
@@ -656,7 +751,7 @@ items:
     authors:
       - "*R. Linfati"
     title: "A trajectory-based metaheuristic for the electric vehicle routing problem"
-    booktitle: "VI META"
+    booktitle: "6th International Conference on Metaheuristics and Nature Inspired Computing"
     address: "Marrakech, Morocco"
     year: 2016
     month: "October"
@@ -668,7 +763,7 @@ items:
       - "J.W. Escobar"
       - "*R. Linfati"
     title: "Una búsqueda tabú granular para el problema de ruteo de vehículos con ventanas de tiempo y flota heterogénea: aplicación en una empresa de consumo masivo"
-    booktitle: "XVIII CLAIO"
+    booktitle: "XVIII Congreso Latino-Iberoamericano de Investigación Operativa"
     address: "Santiago, Chile"
     year: 2016
     month: "October"
@@ -678,7 +773,7 @@ items:
     authors:
       - "*R. Linfati"
     title: "El problema de ruteo de vehículos eléctricos multi deposito, comparación de metaheurísticas granulares de trayectoria"
-    booktitle: "XVIII CLAIO"
+    booktitle: "XVIII Congreso Latino-Iberoamericano de Investigación Operativa"
     address: "Santiago, Chile"
     year: 2016
     month: "October"
@@ -690,7 +785,7 @@ items:
       - "R. Linfati"
       - "*P. Ortiz"
     title: "Optimización de operaciones logístico-humanitarias para la planificación ante desastres en la ciudad de Talcahuano, Chile"
-    booktitle: "XVIII CLAIO"
+    booktitle: "XVIII Congreso Latino-Iberoamericano de Investigación Operativa"
     address: "Santiago, Chile"
     year: 2016
     month: "October"
@@ -704,11 +799,11 @@ items:
       - "R. Linfati"
       - "M. Granada"
     title: "A hybrid metaheuristic approach for the capacitated vehicle routing problem with container loading constraints"
-    booktitle: "IESM 2015"
+    booktitle: "International Conference on Industrial Engineering and Systems Management"
     address: "Sevilla, España"
     year: 2015
     month: "Octubre"
-    url: "http://www.i4e2.org/iesm15/index.html"
+    url: "https://www.uphf.fr/evenements/node/39"
   - key: fuentealba2015optima
     entry: inproceedings
     authors:
@@ -716,11 +811,14 @@ items:
       - "L. Pradenas-Rojas"
       - "R. Linfati"
     title: "Un modelo matematico para el soporte a la planificacion integrada entre cosecha forestal y aserraderos"
-    booktitle: "XI Optima"
+    booktitle: "XI Congreso Chileno de Investigación Operativa"
     address: "Concepción, Chile"
     year: 2015
     month: "Octubre"
-    url: ["https://drive.google.com/folderview?id=0ByDiC3oM1jpgOE9BdWs3RnZiS1k&usp=drive_web", "https://drive.google.com/folderview?id=0ByDiC3oM1jpgZHYtQTFmLV9RS3c&usp=sharing", "http://optima2015.cl/"]
+    url:
+      - "https://drive.google.com/folderview?id=0ByDiC3oM1jpgOE9BdWs3RnZiS1k&usp=drive_web"
+      - "https://drive.google.com/folderview?id=0ByDiC3oM1jpgZHYtQTFmLV9RS3c&usp=sharing"
+      - "https://www.ichio.cl/"
   - key: escobar2015ciio
     entry: inproceedings
     authors:
@@ -730,11 +828,11 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "A metaheuristic algorithm for the location routing problem with heterogeneous fleet"
-    booktitle: "II Congreso Internacional Industria y Organizaciones - Logistica, Innovacion y Desarrollo Tecnologico"
-    address: "Bogota, Colombia"
+    booktitle: "II Congreso Internacional Industria y Organizaciones - Logística, Innovación y Desarrollo Tecnológico"
+    address: "Bogotá, Colombia"
     year: 2015
     month: "Agosto"
-    url: "http://www.seprologistica.unal.edu.co/congresoInternacional/IIcongreso/"
+    url: "https://seprologistica.unal.edu.co/CIIO"
   - key: bernal2015ciio
     entry: inproceedings
     authors:
@@ -744,11 +842,11 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "A probabilistic granular tabu search for the distance constrained capacitated vehicle routing problem"
-    booktitle: "II Congreso Internacional Industria y Organizaciones - Logistica, Innovacion y Desarrollo Tecnologico"
-    address: "Bogota, Colombia"
+    booktitle: "II Congreso Internacional Industria y Organizaciones - Logística, Innovación y Desarrollo Tecnológico"
+    address: "Bogotá, Colombia"
     year: 2015
     month: "Agosto"
-    url: "http://www.seprologistica.unal.edu.co/congresoInternacional/IIcongreso/"
+    url: "https://seprologistica.unal.edu.co/CIIO"
   - key: gatica2015ciio
     entry: inproceedings
     authors:
@@ -759,12 +857,12 @@ items:
       - "J.W. Escobar"
       - "R. Linfati"
       - "P. Adasme"
-    title: "Una aplicación web, para asignación y ruteo de vehiculos en caso de desastres"
-    booktitle: "II Congreso Internacional Industria y Organizaciones - Logistica, Innovacion y Desarrollo Tecnologico"
-    address: "Bogota, Colombia"
+    title: "Una aplicación web, para asignación y ruteo de vehículos en caso de desastres"
+    booktitle: "II Congreso Internacional Industria y Organizaciones - Logística, Innovación y Desarrollo Tecnológico"
+    address: "Bogotá, Colombia"
     year: 2015
     month: "Agosto"
-    url: "http://www.seprologistica.unal.edu.co/congresoInternacional/IIcongreso/"
+    url: "https://seprologistica.unal.edu.co/CIIO"
   - key: zambrano2015siii
     entry: inproceedings
     authors:
@@ -775,19 +873,19 @@ items:
     address: "Concepción, Chile"
     year: 2015
     month: "Agosto"
-    url: "http://www.8siii.com/"
+    url: "https://industrial.ubiobio.cl/"
   - key: fuentealba2015siii
     entry: inproceedings
     authors:
       - "S. Fuentealba"
       - "L. Pradenas-Rojas"
       - "*R. Linfati"
-    title: "Planificación tactica integrada entre cosecha forestal y aserraderos, propuesta de un modelo matemático"
+    title: "Planificación táctica integrada entre cosecha forestal y aserraderos, propuesta de un modelo matemático"
     booktitle: "VIII Simposio Internacional de Ingeniería Industrial"
     address: "Concepción, Chile"
     year: 2015
     month: "Agosto"
-    url: "http://www.8siii.com/"
+    url: "https://industrial.ubiobio.cl/"
   - key: braga2015jaiio
     entry: inproceedings
     authors:
@@ -796,7 +894,7 @@ items:
       - "J. Marenco"
       - "R. Linfati"
     title: "Estudio poliedral del problema de coloreo de maximo impacto"
-    booktitle: "44 JAIIO"
+    booktitle: "44 Jornadas Argentinas de Informática e Investigación Operativa"
     address: "Rosario, Argentina"
     year: 2015
     month: "Agosto"
@@ -811,11 +909,11 @@ items:
       - "C. Artigues"
       - "P. López"
     title: "A mathematical model and solution for remanufacturing in a sawmill"
-    booktitle: "EWG ORD 2015"
+    booktitle: "EWG ORD-IFORS Workshop on OR for Development"
     address: "Glasgow, Scotland"
     year: 2015
     month: "Julio"
-    url: "http://ifors.org/web/wp-content/uploads/2015/03/9.-LorenaPaperEWG-ORD2015.pdf"
+    url: "https://euro2015.euro-online.org/programme/satellite-events.html"
   - key: escobar2015asocio
     entry: inproceedings
     authors:
@@ -825,11 +923,11 @@ items:
       - "M. Granada"
       - "R. Linfati"
     title: "A hybrid metaheuristic approach for the capacitated vehicle routing problem with container loading constraints"
-    booktitle: "I ASOCIO"
-    address: "Chia, Colombia"
+    booktitle: "I Congreso Colombiano de Investigación Operativa"
+    address: "Chía, Colombia"
     year: 2015
     month: "Julio"
-    url: "http://www.unisabana.edu.co/unidades-academicas/eicea/congreso-de-la-asocio/llamado-a-contribuciones/"
+    url: "https://asociocolombia.org/"
   - key: escobar2015asociotalk
     entry: inproceedings
     authors:
@@ -839,11 +937,11 @@ items:
       - "R. Linfati"
       - "G. Gatica"
     title: "A simulated annealing approach for the location-routing problem with heterogeneous fleet"
-    booktitle: "I ASOCIO"
-    address: "Chia, Colombia"
+    booktitle: "I Congreso Colombiano de Investigación Operativa"
+    address: "Chía, Colombia"
     year: 2015
     month: "Julio"
-    url: "http://www.unisabana.edu.co/unidades-academicas/eicea/congreso-de-la-asocio/llamado-a-contribuciones/"
+    url: "https://asociocolombia.org/"
   - key: gatica2015asocio
     entry: inproceedings
     authors:
@@ -852,12 +950,12 @@ items:
       - "J.W. Escobar"
       - "R. Linfati"
       - "*J. Cifuentes"
-    title: "Una maquina evolutiva para el strip packing problem"
-    booktitle: "I ASOCIO"
-    address: "Chia, Colombia"
+    title: "Una máquina evolutiva para el strip packing problem"
+    booktitle: "I Congreso Colombiano de Investigación Operativa"
+    address: "Chía, Colombia"
     year: 2015
     month: "Julio"
-    url: "http://www.unisabana.edu.co/unidades-academicas/eicea/congreso-de-la-asocio/llamado-a-contribuciones/"
+    url: "https://asociocolombia.org/"
   - key: fuentealba2015asocio
     entry: inproceedings
     authors:
@@ -865,11 +963,11 @@ items:
       - "L. Pradenas-Rojas"
       - "*R. Linfati"
     title: "Un modelo matemático para el soporte a la planificación integrada entre cosecha forestal y aserraderos"
-    booktitle: "I ASOCIO"
-    address: "Chia, Colombia"
+    booktitle: "I Congreso Colombiano de Investigación Operativa"
+    address: "Chía, Colombia"
     year: 2015
     month: "Julio"
-    url: "http://www.unisabana.edu.co/unidades-academicas/eicea/congreso-de-la-asocio/llamado-a-contribuciones/"
+    url: "https://asociocolombia.org/"
   - key: bernal2015asocio
     entry: inproceedings
     authors:
@@ -879,11 +977,11 @@ items:
       - "*R. Linfati"
       - "G. Gatica"
     title: "A probabilistic granular tabu search for the distance constrained capacitated vehicle routing problem"
-    booktitle: "I ASOCIO"
-    address: "Chia, Colombia"
+    booktitle: "I Congreso Colombiano de Investigación Operativa"
+    address: "Chía, Colombia"
     year: 2015
     month: "Julio"
-    url: "http://www.unisabana.edu.co/unidades-academicas/eicea/congreso-de-la-asocio/llamado-a-contribuciones/"
+    url: "https://asociocolombia.org/"
   - key: barros2014alioeuro
     entry: inproceedings
     authors:
@@ -922,11 +1020,11 @@ items:
       - "C. Contreras-Bolton"
       - "R. Linfati"
     title: "Aplicación web para gestión de inventarios"
-    booktitle: "CLAIO XVII"
-    address: "Monterrey, Mexico"
+    booktitle: "XVII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Monterrey, México"
     year: 2014
     month: "October"
-    url: "http://pisis.fime.uanl.mx/claio2014/"
+    url: "https://www.alio-online.com/"
   - key: puenayan2014claio
     entry: inproceedings
     authors:
@@ -934,12 +1032,12 @@ items:
       - "J.C. Londoño"
       - "*J.W. Escobar"
       - "R. Linfati"
-    title: "Un algoritmo metaheuristico para la solución de un problema de ruteo de vehículos con flota heterogénea"
-    booktitle: "CLAIO XVII"
-    address: "Monterrey, Mexico"
+    title: "Un algoritmo metaheurístico para la solución de un problema de ruteo de vehículos con flota heterogénea"
+    booktitle: "XVII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Monterrey, México"
     year: 2014
     month: "October"
-    url: "http://pisis.fime.uanl.mx/claio2014/"
+    url: "https://www.alio-online.com/"
   - key: linfati2014claio
     entry: inproceedings
     authors:
@@ -947,11 +1045,11 @@ items:
       - "B. Cuevas"
       - "J.W. Escobar"
     title: "Un algoritmo basado en búsqueda tabú granular para el problema de balanceo de bicicletas públicas usando múltiples vehículos"
-    booktitle: "CLAIO XVII"
-    address: "Monterrey, Mexico"
+    booktitle: "XVII Congreso Latino-Iberoamericano de Investigación Operativa"
+    address: "Monterrey, México"
     year: 2014
     month: "October"
-    url: "http://pisis.fime.uanl.mx/claio2014/"
+    url: "https://www.alio-online.com/"
   - key: gatica2014ciio
     entry: inproceedings
     authors:
@@ -960,24 +1058,24 @@ items:
       - "R. Linfati"
       - "P. Adasme"
       - "*J.W. Escobar"
-    title: "Una heuristica para el periodic location routing problem"
-    booktitle: "I Congreso Internacional Industria y Organizaciones - Logistica para la Competitividad"
-    address: "Bogota, Colombia"
+    title: "Una heurística para el periodic location routing problem"
+    booktitle: "I Congreso Internacional Industria y Organizaciones - Logística para la Competitividad"
+    address: "Bogotá, Colombia"
     year: 2014
     month: "Agosto"
-    url: "http://www.seprologistica.unal.edu.co/congresoInternacional/"
+    url: "https://seprologistica.unal.edu.co/CIIO"
   - key: linfati2014ciio
     entry: inproceedings
     authors:
       - "*R. Linfati"
       - "B. Cuevas"
       - "J.W. Escobar"
-    title: "Un algoritmo basado en busqueda tabu granular para el problema de balanceo de bicicletas publicas usando multiples vehiculos"
-    booktitle: "I Congreso Internacional Industria y Organizaciones - Logistica para la Competitividad"
-    address: "Bogota, Colombia"
+    title: "Un algoritmo basado en búsqueda tabú granular para el problema de balanceo de bicicletas públicas usando múltiples vehículos"
+    booktitle: "I Congreso Internacional Industria y Organizaciones - Logística para la Competitividad"
+    address: "Bogotá, Colombia"
     year: 2014
     month: "Agosto"
-    url: "http://www.seprologistica.unal.edu.co/congresoInternacional/"
+    url: "https://seprologistica.unal.edu.co/CIIO"
   - key: bravo2013optima
     entry: inproceedings
     authors:
@@ -985,35 +1083,36 @@ items:
       - "L. Pradenas-Rojas"
       - "R. Linfati"
     title: "Optimización de la remanufactura en un aserradero"
-    booktitle: "X Optima"
+    booktitle: "X Congreso Chileno de Investigación Operativa"
     address: "Concepción, Chile"
     year: 2013
     month: "October"
-    url: "http://www.optima2013.cl/"
+    url: "https://www.ichio.cl/"
   - key: linfati2013optima
     entry: inproceedings
     authors:
       - "*R. Linfati"
       - "J.W. Escobar"
       - "G. Gatica"
-    title: "Un algoritmo heurístico basado en búsqueda tabu granular para el problema de localización y ruteo con flota heterogénea"
-    booktitle: "X Optima"
+    title: "Un algoritmo heurístico basado en búsqueda tabú granular para el problema de localización y ruteo con flota heterogénea"
+    booktitle: "X Congreso Chileno de Investigación Operativa"
     address: "Concepción, Chile"
     year: 2013
     month: "October"
-    url: "http://www.optima2013.cl/"
+    url: "https://www.ichio.cl/"
   - key: linfati2013jaiio
     entry: inproceedings
     authors:
       - "*R. Linfati"
       - "J.W. Escobar"
+      - "M.G. Baldoquin"
       - "P. Toth"
     title: "Algoritmos heurísticos para el problema de localización y ruteo de vehículos, y su aplicabilidad al problema de ruteo de vehículos con múltiples depósitos"
-    booktitle: "42 JAIIO"
-    address: "Córdoba Capital, Argentina"
+    booktitle: "42 Jornadas Argentinas de Informática e Investigación Operativa"
+    address: "Córdoba, Argentina"
     year: 2013
     month: "September"
-    url: "http://www.41jaiio.org.ar/sites/default/files/Programa%2041%20JAIIO.pdf"
+    url: "https://42jaiio.sadio.org.ar/sites/default/files/Programa42JAIIO.pdf"
   - key: escobar2013tristan
     entry: inproceedings
     authors:
@@ -1022,7 +1121,7 @@ items:
       - "M.G. Baldoquin"
       - "P. Toth"
     title: "A metaheuristic algorithm for the multi-depot vehicle routing problem"
-    booktitle: "TRISTAN VIII"
+    booktitle: "Eighth Triennial Symposium on Transportation Analysis"
     address: "San Pedro de Atacama, Chile"
     year: 2013
     month: "June"
@@ -1035,7 +1134,7 @@ items:
       - "M.G. Baldoquin"
       - "*P. Toth"
     title: "Metaheuristics and local search procedures for the capacitated location routing problem"
-    booktitle: "ISORAP 2013"
+    booktitle: "International Symposium on Operational Research and Applications"
     address: "Marrakech, Morocco"
     year: 2013
     month: "May"
@@ -1051,7 +1150,7 @@ items:
     booktitle: "INFORMS Annual Meeting 2012"
     address: "Phoenix, USA"
     year: 2012
-    url: "http://meetings2.informs.org/phoenix2012/index.php"
+    url: "https://news.engineering.asu.edu/2012/10/asu-expertise-in-analytics-helps-bring-major-international-conference-to-phoenix/"
   - key: linfati2012evocop
     entry: inproceedings
     authors:
@@ -1059,10 +1158,10 @@ items:
       - "A. Tramontani"
       - "P. Toth"
     title: "An integer linear programming model for the optimal assignment of referees: The Italian volleyball championships case"
-    booktitle: "25th Conference of European Chapter on Combinatorial Optimization"
-    address: "Antalya, Turkey"
+    booktitle: "25th Conference of the European Chapter on Combinatorial Optimization"
+    address: "Antalya, Türkiye"
     year: 2012
-    url: "http://www.eccoxxv.org/wp-content/uploads/ECCO-XXV-Final-Program.pdf"
+    url: "https://redmine.iam.upr.si/attachments/download/1004/ECCOXXV_Preliminary_Program.pdf"
   - key: garcia2012smio
     entry: inproceedings
     authors:
@@ -1072,11 +1171,11 @@ items:
       - "M. Elizondo"
       - "D. Vigo"
     title: "A metaheuristic algorithm based on a granular tabu search for the distance constrained vehicle routing problem"
-    booktitle: "Primer Congreso Nacional SMIO"
-    address: "Guadalajara, Mexico"
+    booktitle: "I Congreso de la Sociedad Mexicana de Investigación de Operaciones"
+    address: "Guadalajara, México"
     year: 2012
     pages: 96
-    url: ["http://redmulticriterio.org/smio/images/pdf/programa_smio.pdf", "http://redmulticriterio.org/smio/images/pdf/smioabstracts.pdf"]
+    url: "https://www.smio.org/"
   - key: escobar2012verolog
     entry: inproceedings
     authors:
@@ -1086,10 +1185,10 @@ items:
       - "P. Toth"
     title: "A metaheuristic algorithm based on a Granular Tabu Search within a Variable Neigborhood Search for the capacitated location-routing problema"
     booktitle: "First meeting of the EURO Working Group on Vehicle Routing and Logistics Optimization"
-    address: "Bologna, Italy"
+    address: "Bologna, Italia"
     year: 2012
     pages: "78-79"
-    url: "http://www.verolog2012.deis.unibo.it/attachments/article/49/Verolog2012programbooklet%20new%20compress.pdf"
+    url: "https://www.euro-online.org/websites/verolog/1st-verolog-conference-2012/"
   - key: escobar2012odyssey
     entry: inproceedings
     authors:
@@ -1102,7 +1201,7 @@ items:
     address: "Mykonos, Greece"
     year: 2012
     pages: "560-563"
-    url: "http://odysseus2012.dmst.aueb.gr/docs/Extended Abstracts.pdf"
+    url: "https://www.aueb.gr/en/node/13765"
   - key: baldoquin2012claio
     entry: inproceedings
     authors:
@@ -1110,10 +1209,12 @@ items:
       - "R. Linfati"
       - "A. Escalera"
     title: "Modelos y algoritmos en la solución de un problema real de agrupamiento y planificación de visitas a clientes"
-    booktitle: "XVI Congreso Latino-Iberoamericano de Investigación de Operaciones"
+    booktitle: "XVI Congreso Latino-Iberoamericano de Investigación Operativa"
     address: "Rio de Janeiro, Brasil"
     year: 2012
-    url: ["http://www.sobrapo.org.br/claiosbpo2012/Programacao_Final.pdf", "http://www2.claiosbpo2012.iltc.br/pdf/100937.pdf"]
+    url:
+      - "http://www.din.uem.br/sbpo/sbpo2012/"
+      - "http://www.din.uem.br/sbpo/sbpo2012/pdf/arq0302.pdf"
   - key: escobar2012claio
     entry: inproceedings
     authors:
@@ -1121,10 +1222,12 @@ items:
       - "R. Linfati"
       - "P. Toth"
     title: "A hybrid metaheuristic algorithm for the capacitated location-routing problem"
-    booktitle: "XVI Congreso Latino-Iberoamericano de Investigación de Operaciones"
+    booktitle: "XVI Congreso Latino-Iberoamericano de Investigación Operativa"
     address: "Rio de Janeiro, Brasil"
     year: 2012
-    url: ["http://www.sobrapo.org.br/claiosbpo2012/Programacao_Final.pdf", "http://www2.claiosbpo2012.iltc.br/pdf/99261.pdf"]
+    url:
+      - "http://www.din.uem.br/sbpo/sbpo2012/"
+      - "http://www.din.uem.br/sbpo/sbpo2012/pdf/arq0370.pdf"
   - key: linfati2007elavio
     entry: inproceedings
     authors:
@@ -1132,7 +1235,7 @@ items:
       - "L. Pradenas-Rojas"
       - "J. Ferland"
     title: "Resolución del problema de trozado de árboles usando descomposición de Benders y Búsqueda Tabú"
-    booktitle: "XII Escuela Latinoamericana de Verano en Investigación Operativa"
+    booktitle: "XII Escuela Latino-Iberoamericana de Verano en Investigación Operativa"
     address: "Itaipava, Brasil"
     year: 2007
-    url: "http://www2.ic.uff.br/elavio/selecionados.htm"
+    url: "https://ic.fcen.uba.ar/elavio/previouseditions.html"

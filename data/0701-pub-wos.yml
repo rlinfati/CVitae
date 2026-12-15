@@ -803,7 +803,7 @@ items:
       - "L. Pradenas-Rojas"
       - "J. Ferland"
     title: "Aggregate planning in forest harvest: A mathematical programming model and solution"
-    journal: "Maderas-Ciencia y Tecnologia"
+    journal: "Maderas. Ciencia y tecnología"
     year: 2016
     volume: 18
     number: 4
@@ -859,12 +859,12 @@ items:
     id-google-scholar: "D03iK_w7-QYC"
     id-ubb-vrip: "45"
     id-orcid: "232545975"
-  - key: linfati2014jart
+  - key: baldoquin2014jart
     entry: article
     authors:
-      - "R. Linfati"
       - "M.G. Baldoquin"
       - "A. Escalera"
+      - "R. Linfati"
     title: "A model and solution method for solving the real-world and complex problem of scheduling visits to customers"
     journal: "Journal of Applied Research and Technology"
     year: 2014
@@ -887,7 +887,7 @@ items:
       - "R. Linfati"
       - "P. Toth"
     title: "A two-phase hybrid heuristic algorithm for the capacitated location-routing problem"
-    journal: "Computers and Operations Research"
+    journal: "Computers & Operations Research"
     year: 2013
     volume: 40
     number: 1

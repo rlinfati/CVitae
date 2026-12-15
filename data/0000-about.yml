@@ -6,14 +6,14 @@ items:
       en: "About Me"
       es: "Sobre mí"
   - text:
-      en: "Rodrigo Linfati is currently a Full Professor (since 2026) in the Department of Industrial Engineering at the Universidad del Bío-Bío in Concepción (Chile), where he joined in 2012. Dr. Linfati earned his Ph.D. in Operational Research from the University of Bologna (Italy). He also earned a Master of Science in Industrial Engineering, an Industrial Engineering Degree, and a Bachelor of Science in Engineering from the Universidad de Concepción (Chile)."
-      es: "Rodrigo Linfati es actualmente Profesor Titular (desde 2026) del Departamento de Ingeniería Industrial de la Universidad del Bío-Bío en Concepción (Chile), donde se incorporó en 2012. El Dr. Linfati obtuvo su Ph.D. en Investigación de Operaciones en la Universidad de Bologna (Italia). También obtuvo un Magíster en Ingeniería Industrial, el título profesional de Ingeniero Civil Industrial y una Licenciatura en Ciencias de la Ingeniería en la Universidad de Concepción (Chile)."
+      en: "Rodrigo Linfati is currently a Full Professor (since 2026) in the Department of Industrial Engineering at the Universidad del Bío-Bío in Concepción (Chile), where he joined in 2012. Dr. Linfati earned his Ph.D. in Operational Research from the University of Bologna (Italia). He also earned a Master of Science in Industrial Engineering, an Industrial Engineering Degree, and a Bachelor of Science in Engineering from the Universidad de Concepción (Chile)."
+      es: "Rodrigo Linfati es actualmente Profesor Titular (desde 2026) del Departamento de Ingeniería Industrial de la Universidad del Bío-Bío en Concepción (Chile), donde se incorporó en 2012. El Dr. Linfati obtuvo su Ph.D. en Investigación Operativa en la Universidad de Bologna (Italia). También obtuvo un Magíster en Ingeniería Industrial, el título profesional de Ingeniero Civil Industrial y una Licenciatura en Ciencias de la Ingeniería en la Universidad de Concepción (Chile)."
   - label:
       en: "Research Areas"
       es: "Áreas de investigación"
     value:
       en: "operations research, combinatorial optimization, metaheuristics, and operations management."
-      es: "investigación de operaciones, optimización combinatoria, metaheurísticas y gestión de operaciones."
+      es: "investigación operativa, optimización combinatoria, metaheurísticas y gestión de operaciones."
   - label:
       en: "Research Interests"
       es: "Intereses de investigación"

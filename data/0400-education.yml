@@ -4,12 +4,10 @@ items:
     web: true
     title:
       en: "PhD in Automatic Control System and Operational Research"
-      es: "Doctorado en Sistemas de Control Automático e Investigación de Operaciones"
+      es: "Doctorado en Sistemas de Control Automático e Investigación Operativa"
     original: "Dottore di Ricerca in Automatica e Ricerca Operativa"
     institution: "Alma Mater Studiorum - Università di Bologna"
-    place:
-      en: "Bologna, Italy"
-      es: "Bologna, Italia"
+    place: "Bologna, Italia"
     thesis:
       en: "Referee Assignment Problem - Case: Italian Volleyball Championships."
       es: "Problema de asignación de árbitros - Caso: campeonatos italianos de voleibol."

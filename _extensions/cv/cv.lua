@@ -393,10 +393,20 @@ local function bib_item(it, style, lang, L)
     out:extend(inl(L["in"] .. ":"))
     out:insert(pandoc.Space())
     out:insert(pandoc.Emph(inl(f("booktitle") or "")))
-    local tail = ""
-    if f("volume") then tail = tail .. ", " .. f("volume") end
-    if f("pages") then tail = tail .. ", " .. f("pages") end
-    out:extend(inl(tail .. "."))
+    -- (Series volume(number), art. N, pp. x-y): series and volume belong together
+    local parts, sv = {}, f("series")
+    if f("volume") then sv = (sv and sv .. " " or "vol. ") .. f("volume") end
+    if sv and f("number") then sv = sv .. "(" .. f("number") .. ")" end
+    if sv then parts[#parts + 1] = sv end
+    if f("article-number") then parts[#parts + 1] = "art. " .. f("article-number") end
+    if f("pages") then parts[#parts + 1] = "pp. " .. f("pages") end
+    if #parts > 0 then
+      out:insert(pandoc.Space())
+      out:extend(inl("(" .. table.concat(parts, ", ") .. ")."))
+    else
+      out:extend(inl("."))
+    end
+    if f("publisher") then out:insert(pandoc.Space()); out:extend(inl(endp(f("publisher")))) end
   elseif style == "talk" then
     out:insert(pandoc.Space())
     out:insert(pandoc.Emph(inl(f("booktitle") or "")))

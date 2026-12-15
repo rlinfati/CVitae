@@ -107,7 +107,7 @@ items:
       - "G. Gatica"
       - "R. Linfati"
     title: "A linear programming model for the parallel non-related machines problem, in the drying area of a Chilean sawmill"
-    journal: "Revista Facultad de Ingeniería - Universidad Pedagógica y Tecnológica de Colombia"
+    journal: "Revista Facultad de Ingeniería (UPTC)"
     year: 2017
     volume: 26
     number: 46
@@ -152,7 +152,7 @@ items:
       - "R. Linfati"
       - "J.W. Escobar"
     title: "A new genotype-phenotype genetic algorithm for the two-dimensional strip packing problem with rotation of 90º"
-    journal: "Ingenieria y Universidad"
+    journal: "Ingeniería y Universidad"
     year: 2016
     volume: 20
     number: 1
@@ -170,7 +170,7 @@ items:
     authors:
       - "J.W. Escobar"
       - "R. Linfati"
-      - "A.J. Wilson"
+      - "W. Adarme-Jaimes"
     title: "A hybrid metaheuristic algorithm for the capacitated location routing problem"
     journal: "DYNA (Colombia)"
     year: 2015
@@ -190,9 +190,9 @@ items:
     authors:
       - "J.W. Escobar"
       - "R. Linfati"
-      - "A.J. Wilson"
+      - "W. Adarme-Jaimes"
     title: "The capacitated location routing problem: review of literature"
-    journal: "Revista Facultad de Ingeniería - Universidad Pedagógica y Tecnológica de Colombia"
+    journal: "Revista Facultad de Ingeniería (UPTC)"
     year: 2015
     volume: 24
     number: 39

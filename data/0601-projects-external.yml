@@ -91,7 +91,7 @@ items:
       es: "ED Performance Predictor: Innovación para la Estandarización de los Procesos de Atención a los Pacientes de Unidades de Emergencia"
     role: Co-I
     code: "CORFO-INNOVA-15.69-IN.IIP"
-    program: "INNOVA BIOBIO"
+    program: "Innova Bío Bío"
     country: "Chile"
     mandante: "CORFO"
     team:
@@ -130,9 +130,7 @@ items:
     program:
       en: "International Cooperation Program"
       es: "Programa de Cooperación Internacional"
-    country:
-      en: "France, Chile"
-      es: "Francia, Chile"
+    country: "France, Chile"
     mandante: "ANID"
     team:
       - "P. López (LAAS, FR)"
@@ -154,9 +152,7 @@ items:
     program:
       en: "International Cooperation Program"
       es: "Programa de Cooperación Internacional"
-    country:
-      en: "France, Brazil, Argentina, Chile"
-      es: "Francia, Brasil, Argentina, Chile"
+    country: "France, Brasil, Argentina, Chile"
     mandante: "ANID"
     team:
       - "M. Campelo (UFC, BR)"
