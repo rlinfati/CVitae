@@ -9,6 +9,8 @@ items:
     url: "https://industrial.ubiobio.cl/"
     web: 2
     web-courses:
+      - en: "Linear Programming"
+        es: "Optimización Lineal"
       - en: "Operations Research"
         es: "Investigación de Operaciones"
       - en: "Logistics and Supply Chain"

@@ -31,11 +31,11 @@ items:
       - {year: 2019}
   - name: "Biomimetics"
     reviews:
-      - {year: 2023}
+      - {year: 2023, n: 2}
   - name: "Clean - Soil, Air, Water"
     reviews:
       - {year: 2022}
-  - name: "Clear Waste Systems"
+  - name: "Cleaner Waste Systems"
     reviews:
       - {year: 2022}
   - name: "Cluster Computing"
@@ -204,7 +204,7 @@ items:
       - {year: 2024}
       - {year: 2023}
       - {year: 2020}
-      - {year: 2019, n: 2}
+      - {year: 2019}
       - {year: 2015}
       - {year: 2013}
   - name: "INVENTUM"
@@ -322,7 +322,7 @@ items:
   - name: "Systems"
     reviews:
       - {year: 2025, n: 2}
-      - {year: 2023, n: 2}
+      - {year: 2023}
   - name: "Telecom"
     reviews:
       - {year: 2025}

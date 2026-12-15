@@ -2,8 +2,8 @@ items:
   - start: 2026
     end: 2027
     title:
-      en: "Consolidation of scientific capacities in resilient logistics and supply chain viability under climate change"
-      es: "Consolidación de capacidades científicas en logística resiliente y viabilidad de cadenas de suministro ante el cambio climático"
+      en: "Consolidation of Chile-Colombia-Europe scientific capacities in resilient logistics and supply chain viability under climate change"
+      es: "Consolidación de capacidades científicas Chile-Colombia-Europa en logística resiliente y viabilidad de cadenas de suministro ante el cambio climático"
     role: PI
     web: 1
     web-mark: true
@@ -47,8 +47,8 @@ items:
   - start: 2017
     end: 2019
     title:
-      en: "Development of optimization models for medium- and short-term mine planning."
-      es: "Desarrollo de modelos de optimización para la planificación minera de mediano y corto plazo."
+      en: "Development of optimization models for medium- and short-term mine planning"
+      es: "Desarrollo de modelos de optimización para la planificación minera de mediano y corto plazo"
     role: YR
     web: 6
     code: "ANID-FONDEF-IT-Minería-IT16M100019"

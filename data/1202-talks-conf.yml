@@ -271,7 +271,7 @@ items:
     year: 2023
     month: "September"
     url: "https://dis2023.ujep.cz/"
-  - key: linfati2023ifors
+  - key: linfati2023iforstalk
     entry: inproceedings
     authors:
       - "*R. Linfati"
@@ -284,7 +284,7 @@ items:
     year: 2023
     month: "July"
     url: "https://doi.org/10.1287/ifors.2023"
-  - key: gatica2023ifors
+  - key: gatica2023iforstalk
     entry: inproceedings
     authors:
       - "*G. Gatica"
@@ -616,6 +616,7 @@ items:
     authors:
       - "G. Gatica"
       - "J. Flores-Carrasco"
+      - "R. Valdés"
       - "*C. Contreras-Bolton"
       - "R. Linfati"
       - "J.W. Escobar"
@@ -750,6 +751,7 @@ items:
     entry: inproceedings
     authors:
       - "*R. Linfati"
+      - "J.W. Escobar"
     title: "A trajectory-based metaheuristic for the electric vehicle routing problem"
     booktitle: "6th International Conference on Metaheuristics and Nature Inspired Computing"
     address: "Marrakech, Morocco"
@@ -778,7 +780,7 @@ items:
     year: 2016
     month: "October"
     url: "http://easychair.org/smart-program/CLAIO-2016/index.html"
-  - key: nunez2016claio
+  - key: nunez2016claiotalk
     entry: inproceedings
     authors:
       - "F. Núñez-Cerda"
@@ -802,7 +804,7 @@ items:
     booktitle: "International Conference on Industrial Engineering and Systems Management"
     address: "Sevilla, España"
     year: 2015
-    month: "Octubre"
+    month: "October"
     url: "https://www.uphf.fr/evenements/node/39"
   - key: fuentealba2015optima
     entry: inproceedings
@@ -810,11 +812,11 @@ items:
       - "*S. Fuentealba"
       - "L. Pradenas-Rojas"
       - "R. Linfati"
-    title: "Un modelo matematico para el soporte a la planificacion integrada entre cosecha forestal y aserraderos"
+    title: "Un modelo matemático para el soporte a la planificación integrada entre cosecha forestal y aserraderos"
     booktitle: "XI Congreso Chileno de Investigación Operativa"
-    address: "Concepción, Chile"
+    address: "Antofagasta, Chile"
     year: 2015
-    month: "Octubre"
+    month: "October"
     url:
       - "https://drive.google.com/folderview?id=0ByDiC3oM1jpgOE9BdWs3RnZiS1k&usp=drive_web"
       - "https://drive.google.com/folderview?id=0ByDiC3oM1jpgZHYtQTFmLV9RS3c&usp=sharing"
@@ -827,11 +829,11 @@ items:
       - "J. Bernal-Moyano"
       - "R. Linfati"
       - "G. Gatica"
-    title: "A metaheuristic algorithm for the location routing problem with heterogeneous fleet"
+    title: "A computational comparison of heuristic algorithms for the location-routing problem with heterogeneous fleet (LRPH)"
     booktitle: "II Congreso Internacional Industria y Organizaciones - Logística, Innovación y Desarrollo Tecnológico"
     address: "Bogotá, Colombia"
     year: 2015
-    month: "Agosto"
+    month: "August"
     url: "https://seprologistica.unal.edu.co/CIIO"
   - key: bernal2015ciio
     entry: inproceedings
@@ -845,7 +847,7 @@ items:
     booktitle: "II Congreso Internacional Industria y Organizaciones - Logística, Innovación y Desarrollo Tecnológico"
     address: "Bogotá, Colombia"
     year: 2015
-    month: "Agosto"
+    month: "August"
     url: "https://seprologistica.unal.edu.co/CIIO"
   - key: gatica2015ciio
     entry: inproceedings
@@ -861,7 +863,7 @@ items:
     booktitle: "II Congreso Internacional Industria y Organizaciones - Logística, Innovación y Desarrollo Tecnológico"
     address: "Bogotá, Colombia"
     year: 2015
-    month: "Agosto"
+    month: "August"
     url: "https://seprologistica.unal.edu.co/CIIO"
   - key: zambrano2015siii
     entry: inproceedings
@@ -872,7 +874,7 @@ items:
     booktitle: "VIII Simposio Internacional de Ingeniería Industrial"
     address: "Concepción, Chile"
     year: 2015
-    month: "Agosto"
+    month: "August"
     url: "https://industrial.ubiobio.cl/"
   - key: fuentealba2015siii
     entry: inproceedings
@@ -884,7 +886,7 @@ items:
     booktitle: "VIII Simposio Internacional de Ingeniería Industrial"
     address: "Concepción, Chile"
     year: 2015
-    month: "Agosto"
+    month: "August"
     url: "https://industrial.ubiobio.cl/"
   - key: braga2015jaiio
     entry: inproceedings
@@ -897,7 +899,7 @@ items:
     booktitle: "44 Jornadas Argentinas de Informática e Investigación Operativa"
     address: "Rosario, Argentina"
     year: 2015
-    month: "Agosto"
+    month: "August"
     url: "http://44jaiio.sadio.org.ar/?q=contsio"
   - key: pradenas2015ewgordtalk
     entry: inproceedings
@@ -912,7 +914,7 @@ items:
     booktitle: "EWG ORD-IFORS Workshop on OR for Development"
     address: "Glasgow, Scotland"
     year: 2015
-    month: "Julio"
+    month: "July"
     url: "https://euro2015.euro-online.org/programme/satellite-events.html"
   - key: escobar2015asocio
     entry: inproceedings
@@ -926,7 +928,7 @@ items:
     booktitle: "I Congreso Colombiano de Investigación Operativa"
     address: "Chía, Colombia"
     year: 2015
-    month: "Julio"
+    month: "July"
     url: "https://asociocolombia.org/"
   - key: escobar2015asociotalk
     entry: inproceedings
@@ -940,7 +942,7 @@ items:
     booktitle: "I Congreso Colombiano de Investigación Operativa"
     address: "Chía, Colombia"
     year: 2015
-    month: "Julio"
+    month: "July"
     url: "https://asociocolombia.org/"
   - key: gatica2015asocio
     entry: inproceedings
@@ -954,19 +956,20 @@ items:
     booktitle: "I Congreso Colombiano de Investigación Operativa"
     address: "Chía, Colombia"
     year: 2015
-    month: "Julio"
+    month: "July"
     url: "https://asociocolombia.org/"
   - key: fuentealba2015asocio
     entry: inproceedings
     authors:
       - "S. Fuentealba"
-      - "L. Pradenas-Rojas"
+      - "J.W. Escobar"
+      - "G. Gatica"
       - "*R. Linfati"
     title: "Un modelo matemático para el soporte a la planificación integrada entre cosecha forestal y aserraderos"
     booktitle: "I Congreso Colombiano de Investigación Operativa"
     address: "Chía, Colombia"
     year: 2015
-    month: "Julio"
+    month: "July"
     url: "https://asociocolombia.org/"
   - key: bernal2015asocio
     entry: inproceedings
@@ -980,7 +983,7 @@ items:
     booktitle: "I Congreso Colombiano de Investigación Operativa"
     address: "Chía, Colombia"
     year: 2015
-    month: "Julio"
+    month: "July"
     url: "https://asociocolombia.org/"
   - key: barros2014alioeuro
     entry: inproceedings
@@ -1058,11 +1061,11 @@ items:
       - "R. Linfati"
       - "P. Adasme"
       - "*J.W. Escobar"
-    title: "Una heurística para el periodic location routing problem"
+    title: "Una heurística para el problema de localización y ruteo de vehículos periódico"
     booktitle: "I Congreso Internacional Industria y Organizaciones - Logística para la Competitividad"
     address: "Bogotá, Colombia"
     year: 2014
-    month: "Agosto"
+    month: "August"
     url: "https://seprologistica.unal.edu.co/CIIO"
   - key: linfati2014ciio
     entry: inproceedings
@@ -1074,7 +1077,7 @@ items:
     booktitle: "I Congreso Internacional Industria y Organizaciones - Logística para la Competitividad"
     address: "Bogotá, Colombia"
     year: 2014
-    month: "Agosto"
+    month: "August"
     url: "https://seprologistica.unal.edu.co/CIIO"
   - key: bravo2013optima
     entry: inproceedings

@@ -7,18 +7,21 @@
     <meta name="description" content="$description$">
     <meta name="color-scheme" content="light dark">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="$root$style.css">
   </head>
 
   <body>
     <header class="container">
       <nav>
         <ul>
-          <li><a href="index.html" class="contrast"><strong>Rodrigo Linfati</strong></a></li>
+          <li><a href="$root$index.html" class="contrast"><strong>Rodrigo Linfati</strong></a></li>
         </ul>
         <ul>
-          <li><a href="index.html"$if(nav-index)$ aria-current="page"$endif$>Home</a></li>
-          <li><a href="CVitae/">CVitae</a></li>
+          <li><a href="$root$index.html"$if(nav-index)$ aria-current="page"$endif$>Home</a></li>
+          <li><a href="$root$education.html"$if(nav-education)$ aria-current="page"$endif$>Education</a></li>
+          <li><a href="$root$work.html"$if(nav-work)$ aria-current="page"$endif$>Work</a></li>
+          <li><a href="$root$research.html"$if(nav-research)$ aria-current="page"$endif$>Research</a></li>
+          <li><a href="$root$CVitae/">CVitae</a></li>
         </ul>
       </nav>
     </header>

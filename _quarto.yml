@@ -9,4 +9,7 @@ project:
     - index-short-en.qmd
     - index-short-es.qmd
     - web/index.qmd
+    - web/education.qmd
+    - web/work.qmd
+    - web/research.qmd
     - web/404.qmd

@@ -1,0 +1,35 @@
+---
+title: "Research - Rodrigo Linfati"
+description: "Research projects and publication profiles of Rodrigo Linfati: ANID-FONDECYT, ANID-REC and Universidad del Bío-Bío research group projects."
+lang: en
+date: today
+date-format: YYYY
+nav-research: true
+format:
+  markdown:
+    output-ext: html
+    template: pico.html
+    wrap: none
+---
+
+```{=html}
+<h2>Publications</h2>
+<p class="links">
+  <a role="button" class="outline" href="https://scholar.google.cl/citations?user=6bJ02OAAAAAJ">Google Scholar</a>
+  <a role="button" class="outline" href="https://www.webofscience.com/wos/author/rid/X-9326-2018">Web of Science</a>
+  <a role="button" class="outline" href="https://www.scopus.com/authid/detail.uri?authorId=55250033800">Scopus</a>
+  <a role="button" class="outline" href="https://orcid.org/0000-0002-7659-383X">ORCID</a>
+</p>
+
+<h2>Projects</h2>
+
+```
+
+{{< cv projects data/0601-projects-external.yml data/0603-projects-groups.yml style=web >}}
+
+```{=html}
+<h3>About ANID and FONDECYT</h3>
+
+```
+
+{{< cv text data/0600-projects-notes.yml web=true >}}

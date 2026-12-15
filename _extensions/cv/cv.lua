@@ -399,7 +399,7 @@ local function bib_item(it, style, lang, L)
     if sv and f("number") then sv = sv .. "(" .. f("number") .. ")" end
     if sv then parts[#parts + 1] = sv end
     if f("article-number") then parts[#parts + 1] = "art. " .. f("article-number") end
-    if f("pages") then parts[#parts + 1] = "pp. " .. f("pages") end
+    if f("pages") then parts[#parts + 1] = (f("pages"):find("-", 1, true) and "pp. " or "p. ") .. f("pages") end
     if #parts > 0 then
       out:insert(pandoc.Space())
       out:extend(inl("(" .. table.concat(parts, ", ") .. ")."))
@@ -569,9 +569,13 @@ local function render_text(items, lang, short)
 end
 
 -- style=web: markup of the personal site (../rlinfati.github.io): <h3> per institution, one <p> per entry
+-- YAML text goes through Pandoc's smart quotes: the site uses plain ones
+local function plain_quotes(v)
+  return (v:gsub("\u{201C}", '"'):gsub("\u{201D}", '"'):gsub("\u{2019}", "'"):gsub("\u{2018}", "'"))
+end
+
 local function html_escape(v)
-  -- YAML text goes through Pandoc's smart quotes: the site uses plain ones
-  return (v:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub("\u{201C}", '"'):gsub("\u{201D}", '"'):gsub("\u{2019}", "'"):gsub("\u{2018}", "'"))
+  return plain_quotes(v:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"))
 end
 
 local function web_education(items, lang, L)
@@ -645,7 +649,7 @@ local function web_work(appointments, programs, leadership, lang, L)
       local name_en, url = title_link(it.title, "en")
       local name_es = title_link(it.title, "es")
       local head = web_link(name_en, url) .. " / <em>" .. html_escape(name_es) .. "</em>: " .. years(it, L)
-      entries[#entries + 1] = { n = tonumber(str(it.web)), lines = web_li(head, nil, lang) }
+      entries[#entries + 1] = { n = tonumber(str(it.web)), lines = web_li(head, it["web-courses"], lang) }
     end
   end
   do
@@ -754,7 +758,7 @@ return {
       if opt(kwargs.style) == "web" then return web_about(read_items(str(args[2])), lang) end
       local blocks = render_text(select_items(read_items(str(args[2])), kwargs), lang, opt(kwargs.short) == "true")
       if opt(kwargs.web) == "true" then  -- the web pages are written as markdown with html blocks: emit html
-        return pandoc.Blocks({ pandoc.RawBlock("html", pandoc.write(pandoc.Pandoc(blocks), "html")) })
+        return pandoc.Blocks({ pandoc.RawBlock("html", plain_quotes(pandoc.write(pandoc.Pandoc(blocks), "html"))) })
       end
       return blocks
     end

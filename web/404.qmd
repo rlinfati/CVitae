@@ -3,6 +3,7 @@ title: "Page Not Found - Rodrigo Linfati"
 lang: en
 date: today
 date-format: YYYY
+root: "/"
 format:
   markdown:
     output-ext: html

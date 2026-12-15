@@ -146,7 +146,7 @@ items:
     volume: 14
     number: 16
     article-number: "6931"
-    pages: "1-12"
+    pages: "1-15"
     issn-online: "2076-3417"
     doi: "10.3390/app14166931"
     id-wos: "WOS:001304954100001"
@@ -396,7 +396,7 @@ items:
     volume: 14
     number: 21
     article-number: "3364"
-    pages: "1-14"
+    pages: "1-13"
     issn-online: "2073-4441"
     doi: "10.3390/w14213364"
     id-wos: "WOS:000882227500001"
@@ -439,7 +439,7 @@ items:
     volume: 14
     number: 18
     article-number: "2847"
-    pages: "1-24"
+    pages: "1-20"
     issn-online: "2073-4441"
     doi: "10.3390/w14182847"
     id-wos: "WOS:000856955600001"

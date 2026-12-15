@@ -19,8 +19,7 @@ items:
           - {year: 2025, n: 6}
           - {year: 2024, n: 4}
           - {year: 2023, n: 6}
-          - {year: 2022, n: 2}
-          - {year: 2021, n: 3}
+          - {year: 2021, n: 5}
           - {year: 2020}
           - {year: 2019, n: 6}
       - name: "Becas de Magíster en el Extranjero Becas Chile"
@@ -40,7 +39,6 @@ items:
       - name: "Beneficio Complementario - Extensión de Beca para Redacción de Tesis Doctoral"
         reviews:
           - {year: 2024, n: 2}
-          - {year: 2023}
           - {year: 2022}
           - {year: 2021, n: 3}
       - name: "Beneficio Complementario - Gastos Operacionales del Proyecto de Tesis Doctoral"
