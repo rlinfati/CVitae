@@ -8,6 +8,7 @@ language:
   title-block-published: Última actualización
 format:
   typst:
+    include-in-header: assets/typst-header.typ
     date-format: "[Última actualización:] D [de] MMMM [de] YYYY"
     output-file: CV-Linfati-short-es.pdf
   docx:

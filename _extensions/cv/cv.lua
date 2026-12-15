@@ -11,7 +11,7 @@ local LABELS = {
     groups = "Research groups",
     and_ = "and", ["in"] = "In",
     idx_title = "indexes", journals = "journal articles", confs = "conference articles and book chapters", preprints = "preprints",
-    thesis = "Thesis", advisor = "Advisor", scholarship = "Scholarship", award = "Award",
+    thesis = "Thesis", advisor = "Advisor", scholarship = "Scholarship", award = "Award", current_position = "Current position",
     role_names = { PI = "Principal Investigator", ["Co-I"] = "Co-Investigator", YR = "Young Researcher", TS = "Technical Staff" },
     as_of = "as of", citations = "Citations", h_index = "h-index", i10_index = "i10-index",
     months = { "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December" },
@@ -25,7 +25,7 @@ local LABELS = {
     groups = "Grupos de investigación",
     and_ = "y", ["in"] = "En",
     idx_title = "índices", journals = "artículos en revistas", confs = "artículos en conferencias y capítulos de libro", preprints = "preprints",
-    thesis = "Tesis", advisor = "Director de tesis", scholarship = "Beca", award = "Premio",
+    thesis = "Tesis", advisor = "Director de tesis", scholarship = "Beca", award = "Premio", current_position = "Cargo actual",
     role_names = { PI = "Investigador/a principal", ["Co-I"] = "Co-investigador/a", YR = "Investigador/a joven", TS = "Personal técnico" },
     as_of = "al", citations = "Citas", h_index = "Índice h", i10_index = "Índice i10",
     months = { "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre" },
@@ -376,6 +376,11 @@ local function bib_item(it, style, lang, L)
     if f("school") then bits[#bits + 1] = f("school") end
     if f("address") then bits[#bits + 1] = f("address") end
     if #bits > 0 then out:insert(pandoc.Space()); out:extend(inl(endp(table.concat(bits, ", ")))) end
+    if it["current-position"] then  -- where the graduate works now
+      out:insert(pandoc.Space())
+      out:insert(pandoc.Emph(inl(L.current_position .. ": " .. loc(it["current-position"], lang))))
+      out:insert(pandoc.Str("."))
+    end
     return out
   end
   out:extend(inl(endp(f("title"))))
