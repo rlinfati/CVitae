@@ -1,0 +1,27 @@
+items:
+  - key: soto2025entrega
+    entry: mastersthesis
+    authors:
+      - "R. Soto-Concha"
+    title: "El Problema de Entrega de Productos con Distintos Tiempos de Liberación en Logística de Última Milla: Modelación Matemática y Enfoque de Resolución con Datos Reales"
+    school: "Universidad del Bío-Bío"
+    degree: "Doctorado en Ingeniería"
+    year: "2025-2"
+    current-position:
+      en: "Associate Professor, Universidad de Los Lagos"
+      es: "Profesor Asociado, Universidad de Los Lagos"
+  - key: mena2025cadena
+    entry: mastersthesis
+    authors:
+      - "J.F. Mena-Reyes"
+    title: "Optimización en la cadena de suministro del bosque a la madera sólida y problemas de corte con un enfoque sostenible"
+    school: "Universidad del Bío-Bío"
+    degree: "Doctorado en Ingeniería de Materiales y Procesos Sustentables"
+    year: "2025-1"
+    current-position:
+      en: "Assistant Professor, Universidad San Sebastián"
+      es: "Profesor Asistente, Universidad San Sebastián"
+    ubb-WERKEN-id: "72230"
+    ubb-WERKEN-call: "T(E) 620.11 M52 2025"
+    ubb-WERKEN-author: "Mena Reyes, Jorge Félix"
+    ubb-WERKEN-title: "Optimización en la cadena de suministro del bosque a la madera sólida y problemas de corte con un enfoque sostenible [recurso electrónico]"
